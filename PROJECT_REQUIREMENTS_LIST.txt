@@ -1,0 +1,81 @@
+Chandrayaan-3 Platform: Required List
+
+1) Product scope
+- Mission reconstruction module: rationale, timeline, spacecraft, landing, results.
+- Interactive moon game module: rover driving, sensor tasks, hazards, scoring.
+
+2) Platforms
+- Web first: desktop and mobile browser.
+- AR optional: mobile/tabletop mode.
+- VR optional: immersive headset mode.
+
+3) Core 3D models
+- LVM3 rocket.
+- Chandrayaan-3 integrated stack.
+- Propulsion module.
+- Vikram lander (body, legs, footpads, antennas, panels).
+- Pragyan rover (wheels, mast, solar panel, instruments).
+- Deployment ramp.
+- Lunar terrain kit (boulders, craters, regolith props).
+
+4) Texture sets (PBR)
+- BaseColor, Normal, Roughness, Metallic, AO.
+- Emissive and Opacity where needed.
+- Gold MLI crinkle textures.
+- Solar panel cell textures.
+- ISRO and Indian flag decals.
+- Lunar regolith tileables (albedo, normal, roughness, height).
+- Starfield skybox/HDR.
+- Earth textures (albedo and clouds).
+
+5) Animation assets
+- Launch sequence.
+- Separation events.
+- Descent attitude changes.
+- Ramp deployment.
+- Rover wheel and steering cycles.
+- Optional hop maneuver.
+
+6) Audio assets
+- UI clicks and alerts.
+- Telemetry beeps.
+- Mission ambience/music.
+- Optional narration tracks.
+
+7) Content/data assets
+- Mission timeline JSON.
+- Instrument metadata (ChaSTE, ILSA, RAMBHA-LP, APXS, LIBS, SHAPE, LRA).
+- Event cards and milestones.
+- Game objective and scoring rules.
+- Quiz and learning content.
+
+8) UX/UI assets
+- Control panel (phase, camera, info toggle, grid toggle).
+- Telemetry overlay.
+- Mission map/timeline screens.
+- Component labels/tooltips.
+- Progress and achievement screens.
+
+9) Technical requirements
+- Web engine: Three.js + React (R3F).
+- Asset format: GLB/glTF.
+- LODs: at least 3 levels per hero model.
+- Mobile optimization: culling, texture compression, atlases.
+- Post-processing: tone mapping, bloom, subtle film grain.
+- State management for mission phases and gameplay.
+
+10) AR and VR extras
+- AR: marker/plane placement, occlusion/shadow plane, mobile-optimized assets.
+- VR: controller interactions, locomotion mode, headset performance profile.
+
+11) Team minimum
+- 1 WebGL developer.
+- 1 3D artist.
+- 1 UI/content specialist.
+
+12) Vendor delivery checklist
+- Real-world scale in meters.
+- Correct pivots/origins and naming hierarchy.
+- Complete PBR map sets.
+- LODs included.
+- Usage rights and licensing cleared.
